@@ -1,3 +1,18 @@
+Package: com.caio.cinemarkbrx
+Name: CinemarkBRX
+Version: 1.0.1
+Architecture: iphoneos-arm
+Description: Revive o app Cinemark Brasil no iOS 6 (iPhone e iPad) com programacao real diaria, todos os cinemas do Brasil, posteres e trailers. Nota: exibe filmes em cartaz e pre-vendas abertas da semana ([PRE-VENDA], como Vingadores: Doutor Destino e Duna: Parte Tres).
+Maintainer: Caio
+Author: Caio
+Section: Fixes
+Depends: python (>= 2.5), com.skyglow.tlsfix, ai.akemi.appinst, ai.akemi.appsyncunified
+Filename: ./debs/com.caio.cinemarkbrx_1.0.1_iphoneos-arm.deb
+Size: 17516072
+MD5sum: 94f2416fdea8f0f809b3cc704d24327d
+SHA1: 30159b7f0ed82766bc392aab875ec2c266e3aacf
+SHA256: a1f921d9d5f86a1464c8728444ef789657446704b8611eca71913a5a8544d89b
+
 Package: br.com.caio.ibooksstorex
 Name: iBooksStoreX
 Depends: mobilesubstrate, firmware (>= 6.0)
