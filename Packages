@@ -45,3 +45,19 @@ Size: 10993594
 MD5sum: a8814fab1afc0bcac5bcc25bf5b52360
 SHA1: 4b461ceb9e1c5eebc3519890e335df497660b879
 SHA256: 7f95dcf246248343fd90663f1da32aa3e58ba4ec5f459a39168467c1234f6e95
+
+Package: br.com.caio.cydiarepohelperx
+Name: CydiaRepoHelperX
+Depends: mobilesubstrate, firmware (>= 6.0)
+Description: Adiciona repos essenciais do iOS 6 ao Cydia e sugere/adiciona automaticamente a repo certa quando faltar alguma dependencia (Depends).
+Maintainer: Caio
+Author: Caio
+Section: Tweaks
+Architecture: iphoneos-arm
+Version: 1.3
+Installed-Size: 188
+Filename: ./debs/br.com.caio.cydiarepohelperx_1.3_iphoneos-arm.deb
+Size: 24514
+MD5sum: 5ec6450820b363bdfbf7ce9984f11903
+SHA1: 380ae436a071a00d4ecb4500003a95f8141a0895
+SHA256: 18c3e333f54c3b7fa3c0efe63aade21ca48759ccb34b7110dd05cc5ef90fb28f
