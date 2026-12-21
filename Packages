@@ -21,7 +21,7 @@ Description: iBooks Store classica para iOS 6 com HQs/Gibis gratis, Manuais Appl
 Maintainer: Caio
 Author: Caio
 Section: Fixes
-Depends: mobilesubstrate, firmware (>= 6.0)
+Depends: mobilesubstrate
 Filename: ./debs/br.com.caio.ibooksstorex_1.0_iphoneos-arm.deb
 Size: 27304
 MD5sum: e0fbdb55a57ff6ad1949896366260549

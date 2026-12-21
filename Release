@@ -7,14 +7,14 @@ Architectures: iphoneos-arm
 Components: main
 Description: Repositorio Cydia brasileiro com tweaks e patches funcionais para iOS 6
 MD5Sum:
- 28ad0eab49d5e26286b2fc1e9937cbf8 1399 Packages
- 6c00ef558b49c65ffed8ed137d850fed 837 Packages.gz
- fd12ebc08df5828baf63535c3b29fe6a 914 Packages.bz2
+ 44da6215bf1c274eff2a6f5775772e7c 1380 Packages
+ 31e3ed4ada0ca066c8aec0455ac2db3e 825 Packages.gz
+ bd95673e596854133340ffe4b67279af 903 Packages.bz2
 SHA1:
- 2bb8537b91c512937d15c90a73181c8270d51b23 1399 Packages
- bd9d89071c42174585e5233a2ee913b58b0e1fb6 837 Packages.gz
- 8e2c0ca0d965ff2acb5c9b4322dac3fb123952e8 914 Packages.bz2
+ 673d9263792187ddcc210ebb48f99afce52193c9 1380 Packages
+ 87f7687f17f4b1b047245dfd14b2217fb0c474be 825 Packages.gz
+ 4f97c46e67f241a17c04afd3d5d3a59e80fd3d53 903 Packages.bz2
 SHA256:
- b9eff449537c1d39484fd086c4d5bb4f1c0cd538db13267afa516b13b1652268 1399 Packages
- f940a2ada5ff5c673b824ba1bb16bb1e24e4be973190b9d60bb38aff926614db 837 Packages.gz
- 6c0e014ba7535d20791a62c0ac55b805f6a2524f7ce55369de62e92af2f78403 914 Packages.bz2
+ 864649f09ef6faf50c959b504dc7fc7695dc8d3b7c3dbd7c72eb7f055e7d055b 1380 Packages
+ c7e0fa57e0cd8258159390deef508569f8ce185fbccc7c3f09cda8283f9f08e4 825 Packages.gz
+ dec96ad9adeb0d480cebf57435f18dde44bf0dcfa82bd3c9965e39b299a2e529 903 Packages.bz2
