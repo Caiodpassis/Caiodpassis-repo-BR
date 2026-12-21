@@ -8,13 +8,13 @@ Components: main
 Description: Repositorio Cydia brasileiro com tweaks e patches funcionais para iOS 6
 MD5Sum:
  30c280e34e260d52f416e6da234be979 1381 Packages
- 4f302c1b2e2d5100427bd279f7369631 825 Packages.gz
+ aeab77c38addecaab5f5268e8dfdd497 825 Packages.gz
  8fd846ede14a6c9ec53b0ae602f5c740 907 Packages.bz2
 SHA1:
  9f1446b4f598d0d4b74731803a49ece64f5860e4 1381 Packages
- 6fd41df9968147af6f1886603176ab4adb38d8f6 825 Packages.gz
+ 216a5d27261a5ba6f19355a68207e99d8c57df55 825 Packages.gz
  8ced43a969d688207fe2c04b9cce186829d76c44 907 Packages.bz2
 SHA256:
  e28324506d2695fbde4bd9faeb9e0e74745027738159c7d6065dd08bd01a460a 1381 Packages
- 96c6bb2973f79eaf4fa5c5174266a7dbb593ffd8468876099d76789598ff3d6e 825 Packages.gz
+ aa1071b12f15520c9b04b7e3263248b7f852666f9fbf345063409364ef92555a 825 Packages.gz
  31842c73ed588b8fa0ab93dbe864e811a24693796c9dd1eaf2005afd08869c94 907 Packages.bz2
