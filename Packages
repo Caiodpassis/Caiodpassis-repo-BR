@@ -13,3 +13,19 @@ MD5sum: 94f2416fdea8f0f809b3cc704d24327d
 SHA1: 30159b7f0ed82766bc392aab875ec2c266e3aacf
 SHA256: a1f921d9d5f86a1464c8728444ef789657446704b8611eca71913a5a8544d89b
 
+Package: br.com.caio.ibooksstorex
+Name: iBooksStoreX
+Depends: mobilesubstrate, firmware (>= 6.0)
+Description: iBooks Store classica para iOS 6 com HQs/Gibis gratis, Manuais Apple, Livros, temas em Madeira/Couro/Vidro/Apple e cache inteligente. Nota: para voltar da loja para a estante, toque em "Estante" e depois em "Library" na tela seguinte (se aparecer "The URL can't be shown", toque em OK e depois na aba Buscar para liberar o botao Library).
+Maintainer: Caio
+Author: Caio
+Section: Tweaks
+Architecture: iphoneos-arm
+Version: 1.0
+Installed-Size: 96
+Filename: ./debs/br.com.caio.ibooksstorex_1.0_iphoneos-arm.deb
+Size: 27304
+MD5sum: e0fbdb55a57ff6ad1949896366260549
+SHA1: 692e9f1ac1225a53bfddfc97c0f6d776d6923722
+SHA256: 2815391175f65292a41861500589713e2cfcedf5e48e122c4cc89086dc001b92
+
