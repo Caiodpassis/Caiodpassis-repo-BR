@@ -28,3 +28,20 @@ MD5sum: e0fbdb55a57ff6ad1949896366260549
 SHA1: 692e9f1ac1225a53bfddfc97c0f6d776d6923722
 SHA256: 2815391175f65292a41861500589713e2cfcedf5e48e122c4cc89086dc001b92
 
+Package: python
+Priority: optional
+Section: Scripting
+Installed-Size: 42760
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Architecture: iphoneos-arm
+Version: 2.5.1-5p
+Depends: berkeleydb, bzip2, expat, libffi, libxml2, openssl, readline, sqlite3, cydia (>= 1.0.2355-38)
+Description: architectural programming language
+Name: Python
+Homepage: http://www.python.org/
+Filename: ./debs/python_2.5.1-5p_iphoneos-arm.deb
+Size: 10993594
+MD5sum: a8814fab1afc0bcac5bcc25bf5b52360
+SHA1: 4b461ceb9e1c5eebc3519890e335df497660b879
+SHA256: 7f95dcf246248343fd90663f1da32aa3e58ba4ec5f459a39168467c1234f6e95
+
