@@ -61,3 +61,19 @@ Size: 24514
 MD5sum: 5ec6450820b363bdfbf7ce9984f11903
 SHA1: 380ae436a071a00d4ecb4500003a95f8141a0895
 SHA256: 18c3e333f54c3b7fa3c0efe63aade21ca48759ccb34b7110dd05cc5ef90fb28f
+
+Package: br.com.caio.musicvideo2026
+Name: MusicVideo2026
+Description: Redireciona a iTunes Store (Musica e Videos) para uma loja local gratuita em 127.0.0.1:8086 com efeitos sazonais.
+Maintainer: Caio
+Author: Caio
+Section: Tweaks
+Depends: mobilesubstrate
+Architecture: iphoneos-arm
+Version: 1.0
+Installed-Size: 148
+Filename: ./debs/br.com.caio.musicvideo2026_1.0_iphoneos-arm.deb
+Size: 27080
+MD5sum: 27dbf3ae1af497cda0054f30ca935a0c
+SHA1: 9daa67dba7a1f8864a06a726069076046690101c
+SHA256: 211757f605e5f1f84677e707541ea0f6550509a16d1d27ad85f9bfc607db07dd
