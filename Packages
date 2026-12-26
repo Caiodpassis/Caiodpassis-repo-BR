@@ -1,0 +1,112 @@
+Package: br.com.caio.cydiarepohelperx
+Version: 1.3
+Architecture: iphoneos-arm
+Maintainer: Caio
+Installed-Size: 188
+Depends: mobilesubstrate, firmware (>= 6.0)
+Filename: ./debs/br.com.caio.cydiarepohelperx_1.3_iphoneos-arm.deb
+Size: 24514
+MD5sum: 5ec6450820b363bdfbf7ce9984f11903
+SHA1: 380ae436a071a00d4ecb4500003a95f8141a0895
+SHA256: 18c3e333f54c3b7fa3c0efe63aade21ca48759ccb34b7110dd05cc5ef90fb28f
+Section: Tweaks
+Description: Adiciona repos essenciais do iOS 6 ao Cydia e sugere/adiciona automaticamente a repo certa quando faltar alguma dependencia (Depends).
+Author: Caio
+Name: CydiaRepoHelperX
+
+Package: br.com.caio.ibooksstorex
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Caio
+Installed-Size: 96
+Depends: mobilesubstrate, firmware (>= 6.0)
+Filename: ./debs/br.com.caio.ibooksstorex_1.0_iphoneos-arm.deb
+Size: 27304
+MD5sum: e0fbdb55a57ff6ad1949896366260549
+SHA1: 692e9f1ac1225a53bfddfc97c0f6d776d6923722
+SHA256: 2815391175f65292a41861500589713e2cfcedf5e48e122c4cc89086dc001b92
+Section: Tweaks
+Description: iBooks Store classica para iOS 6 com HQs/Gibis gratis, Manuais Apple, Livros, temas em Madeira/Couro/Vidro/Apple e cache inteligente. Nota: para voltar da loja para a estante, toque em "Estante" e depois em "Library" na tela seguinte (se aparecer "The URL can't be shown", toque em OK e depois na aba Buscar para liberar o botao Library).
+Author: Caio
+Name: iBooksStoreX
+
+Package: br.com.caio.musicvideo2026
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Caio
+Installed-Size: 148
+Depends: mobilesubstrate
+Filename: ./debs/br.com.caio.musicvideo2026_1.0_iphoneos-arm.deb
+Size: 27080
+MD5sum: 27dbf3ae1af497cda0054f30ca935a0c
+SHA1: 9daa67dba7a1f8864a06a726069076046690101c
+SHA256: 211757f605e5f1f84677e707541ea0f6550509a16d1d27ad85f9bfc607db07dd
+Section: Tweaks
+Description: Redireciona a iTunes Store (Musica e Videos) para uma loja local gratuita em 127.0.0.1:8086 com efeitos sazonais.
+Author: Caio
+Name: MusicVideo2026
+
+Package: com.caio.cinemarkbrx
+Version: 1.0.1
+Architecture: iphoneos-arm
+Maintainer: Caio
+Depends: python (>= 2.5), com.skyglow.tlsfix, ai.akemi.appinst, ai.akemi.appsyncunified
+Filename: ./debs/com.caio.cinemarkbrx_1.0.1_iphoneos-arm.deb
+Size: 17515924
+MD5sum: 20eded6024e19eb64ce2b01e3a5458b0
+SHA1: f74920c95b525c120ccd29a2b790b0d20dd30949
+SHA256: 3a9c9f62aad84db052dec35dbdcb75fdf7a3dc523ec6cf98fb8b033bfc0c7f86
+Section: Tweaks
+Description: Revive o app Cinemark Brasil no iOS 6 (iPhone e iPad) com programacao real diaria, todos os cinemas do Brasil, posteres e trailers. Nota: exibe filmes em cartaz e pre-vendas abertas da semana ([PRE-VENDA], como Vingadores: Doutor Destino e Duna: Parte Tres).
+Author: Caio
+Name: CinemarkBRX
+
+Package: com.caiodpassis.mydisneyfix
+Version: 2.1.0
+Architecture: iphoneos-arm
+Maintainer: Caiodpassis
+Installed-Size: 44
+Depends: mobilesubstrate
+Filename: ./debs/com.caiodpassis.mydisneyfix_2.1.0_iphoneos-arm.deb
+Size: 9424
+MD5sum: c84ec053cafcb2dad02b2ee45113ba71
+SHA1: 3b2397ec447ff678968ae4b04ad493fc11b53421
+SHA256: 920fe9c2cacef430f1960484f231c4741903591db003dd0e855074c9cb094929
+Section: Tweaks
+Description: Restaura fotos e mapas no My Disney Experience (iOS 6)
+Author: Caiodpassis
+Name: MyDisneyFix
+
+Package: com.nicola.navigatoreosm
+Version: 1.3.17.1-ios6
+Architecture: iphoneos-arm
+Maintainer: Nicola & iOS 6 Revival
+Installed-Size: 3468
+Depends: firmware (>= 6.0)
+Filename: ./debs/com.nicola.navigatoreosm_1.3.17.1-ios6_iphoneos-arm.deb
+Size: 1326516
+MD5sum: 23cc6bb155920b3c731a8f57e3db185d
+SHA1: 241903ed0a416d86c3feec2c5e7db1764f327764
+SHA256: ee22eaf77dcf7bc30750af80e898228749fb7bff2dc4fb786fbc572ea5ac1397
+Section: Applications
+Description: Navigatore GPS Nativo con OpenStreetMap per iOS 6 (iPad / iPhone)
+Author: Nicola
+Name: NavigatorOSM
+
+Package: python
+Version: 2.5.1-5p
+Architecture: iphoneos-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 42760
+Depends: berkeleydb, bzip2, expat, libffi, libxml2, openssl, readline, sqlite3, cydia (>= 1.0.2355-38)
+Filename: ./debs/python_2.5.1-5p_iphoneos-arm.deb
+Size: 10993594
+MD5sum: a8814fab1afc0bcac5bcc25bf5b52360
+SHA1: 4b461ceb9e1c5eebc3519890e335df497660b879
+SHA256: 7f95dcf246248343fd90663f1da32aa3e58ba4ec5f459a39168467c1234f6e95
+Section: Scripting
+Priority: optional
+Homepage: http://www.python.org/
+Description: architectural programming language
+Name: Python
+
