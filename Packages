@@ -4,7 +4,7 @@ Architecture: iphoneos-arm
 Maintainer: Caio
 Installed-Size: 188
 Depends: mobilesubstrate, firmware (>= 6.0)
-Filename: ./debs/br.com.caio.cydiarepohelperx_1.3_iphoneos-arm.deb
+Filename: debs/br.com.caio.cydiarepohelperx_1.3_iphoneos-arm.deb
 Size: 24514
 MD5sum: 5ec6450820b363bdfbf7ce9984f11903
 SHA1: 380ae436a071a00d4ecb4500003a95f8141a0895
@@ -20,7 +20,7 @@ Architecture: iphoneos-arm
 Maintainer: Caio
 Installed-Size: 96
 Depends: mobilesubstrate, firmware (>= 6.0)
-Filename: ./debs/br.com.caio.ibooksstorex_1.0_iphoneos-arm.deb
+Filename: debs/br.com.caio.ibooksstorex_1.0_iphoneos-arm.deb
 Size: 27304
 MD5sum: e0fbdb55a57ff6ad1949896366260549
 SHA1: 692e9f1ac1225a53bfddfc97c0f6d776d6923722
@@ -36,7 +36,7 @@ Architecture: iphoneos-arm
 Maintainer: Caio
 Installed-Size: 148
 Depends: mobilesubstrate
-Filename: ./debs/br.com.caio.musicvideo2026_1.0_iphoneos-arm.deb
+Filename: debs/br.com.caio.musicvideo2026_1.0_iphoneos-arm.deb
 Size: 27080
 MD5sum: 27dbf3ae1af497cda0054f30ca935a0c
 SHA1: 9daa67dba7a1f8864a06a726069076046690101c
@@ -51,7 +51,7 @@ Version: 1.0.1
 Architecture: iphoneos-arm
 Maintainer: Caio
 Depends: python (>= 2.5), com.skyglow.tlsfix, ai.akemi.appinst, ai.akemi.appsyncunified
-Filename: ./debs/com.caio.cinemarkbrx_1.0.1_iphoneos-arm.deb
+Filename: debs/com.caio.cinemarkbrx_1.0.1_iphoneos-arm.deb
 Size: 17515924
 MD5sum: 20eded6024e19eb64ce2b01e3a5458b0
 SHA1: f74920c95b525c120ccd29a2b790b0d20dd30949
@@ -67,7 +67,7 @@ Architecture: iphoneos-arm
 Maintainer: Caiodpassis
 Installed-Size: 44
 Depends: mobilesubstrate
-Filename: ./debs/com.caiodpassis.mydisneyfix_2.1.0_iphoneos-arm.deb
+Filename: debs/com.caiodpassis.mydisneyfix_2.1.0_iphoneos-arm.deb
 Size: 9424
 MD5sum: c84ec053cafcb2dad02b2ee45113ba71
 SHA1: 3b2397ec447ff678968ae4b04ad493fc11b53421
@@ -77,13 +77,45 @@ Description: Restaura fotos e mapas no My Disney Experience (iOS 6)
 Author: Caiodpassis
 Name: MyDisneyFix
 
+Package: com.caiodpassis.podcaststorex
+Version: 1.3.1
+Architecture: iphoneos-arm
+Maintainer: Caiodpassis
+Installed-Size: 80
+Depends: mobilesubstrate
+Filename: debs/com.caiodpassis.podcaststorex_1.3.1_iphoneos-arm.deb
+Size: 20074
+MD5sum: d08c0149aa261f6352253c941e44f73a
+SHA1: 7a5ab32acd0565e892ca7d73c8469d179a50f78d
+SHA256: 5ed47839b2d23ed3ebabd25a7172099c20a210e7e8636bc4a15ccc77acfd035f
+Section: Tweaks
+Description: Substitui a Store e Top Charts do Podcasts (iOS 6) por loja gratuita com temas esqueumorficos, progresso e My Stations
+Author: Caiodpassis
+Name: PodcastStoreX
+
+Package: com.caiodpassis.podcaststorex
+Version: 1.3.1-1+debug
+Architecture: iphoneos-arm
+Maintainer: Caiodpassis
+Installed-Size: 100
+Depends: mobilesubstrate
+Filename: debs/com.caiodpassis.podcaststorex_1.3.1-1+debug_iphoneos-arm.deb
+Size: 26312
+MD5sum: 294f08bd72031535983948b3c854772b
+SHA1: 6c1c30fb627e07163b59d8fc1197c1769f1f4fc1
+SHA256: 038b37cdb98acd7132fc8cddd1d0e792e5457a2ae9c8389cb384a17e040efe75
+Section: Tweaks
+Description: Substitui a Store e Top Charts do Podcasts (iOS 6) por loja gratuita com temas esqueumorficos, progresso e My Stations
+Author: Caiodpassis
+Name: PodcastStoreX
+
 Package: com.nicola.navigatoreosm
 Version: 1.3.17.1-ios6
 Architecture: iphoneos-arm
 Maintainer: Nicola & iOS 6 Revival
 Installed-Size: 3468
 Depends: firmware (>= 6.0)
-Filename: ./debs/com.nicola.navigatoreosm_1.3.17.1-ios6_iphoneos-arm.deb
+Filename: debs/com.nicola.navigatoreosm_1.3.17.1-ios6_iphoneos-arm.deb
 Size: 1326516
 MD5sum: 23cc6bb155920b3c731a8f57e3db185d
 SHA1: 241903ed0a416d86c3feec2c5e7db1764f327764
@@ -99,7 +131,7 @@ Architecture: iphoneos-arm
 Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
 Installed-Size: 42760
 Depends: berkeleydb, bzip2, expat, libffi, libxml2, openssl, readline, sqlite3, cydia (>= 1.0.2355-38)
-Filename: ./debs/python_2.5.1-5p_iphoneos-arm.deb
+Filename: debs/python_2.5.1-5p_iphoneos-arm.deb
 Size: 10993594
 MD5sum: a8814fab1afc0bcac5bcc25bf5b52360
 SHA1: 4b461ceb9e1c5eebc3519890e335df497660b879
