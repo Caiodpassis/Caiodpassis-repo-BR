@@ -61,6 +61,54 @@ Description: Revive o app Cinemark Brasil no iOS 6 (iPhone e iPad) com programac
 Author: Caio
 Name: CinemarkBRX
 
+Package: com.caiodpassis.fmipfix
+Version: 3.3.2
+Architecture: iphoneos-arm
+Maintainer: Caiodpassis
+Installed-Size: 40
+Depends: mobilesubstrate
+Filename: debs/com.caiodpassis.fmipfix_3.3.2_iphoneos-arm.deb
+Size: 7184
+MD5sum: a1a561b258d41f79d2da997149ffc3c2
+SHA1: 8e31c364b3f366c774ebcb2f6187cd56dca4fc56
+SHA256: 16c62f0a60b0824904e465b66fae2b8e745a76c2482c0dc24fe9a52130e41b5c
+Section: Tweaks
+Description: Diagnostico e correcao do envio de localizacao do Buscar Meu iPhone (aosnotifyd) no iOS 6
+Author: Caiodpassis
+Name: FMIPFix
+
+Package: com.caiodpassis.fmipfix
+Version: 3.3.2-1+debug
+Architecture: iphoneos-arm
+Maintainer: Caiodpassis
+Installed-Size: 52
+Depends: mobilesubstrate
+Filename: debs/com.caiodpassis.fmipfix_3.3.2-1+debug_iphoneos-arm.deb
+Size: 9456
+MD5sum: 1715b5c252e30f2c4b4b273d53d65e1b
+SHA1: d55dcc7ef5ca7fbee12cefa4471b4349782f3a26
+SHA256: 4129ce673e45fa28eaf7c1b64cee80a44d93f10498f6dcb66b205960419cf839
+Section: Tweaks
+Description: Diagnostico e correcao do envio de localizacao do Buscar Meu iPhone (aosnotifyd) no iOS 6
+Author: Caiodpassis
+Name: FMIPFix
+
+Package: com.caiodpassis.fmipfix
+Version: 3.3.2-2+debug
+Architecture: iphoneos-arm
+Maintainer: Caiodpassis
+Installed-Size: 52
+Depends: mobilesubstrate
+Filename: debs/com.caiodpassis.fmipfix_3.3.2-2+debug_iphoneos-arm.deb
+Size: 9458
+MD5sum: f796c8ef72239fd371f81db4688b4b16
+SHA1: 6f52a06437d05512ea7719e70059eca796d8f2d0
+SHA256: ca72b1af4f0433d1d951cabe35481a24924bb1e5236ba5ced60b3abe9447d15b
+Section: Tweaks
+Description: Diagnostico e correcao do envio de localizacao do Buscar Meu iPhone (aosnotifyd) no iOS 6
+Author: Caiodpassis
+Name: FMIPFix
+
 Package: com.caiodpassis.mydisneyfix
 Version: 2.1.0
 Architecture: iphoneos-arm
