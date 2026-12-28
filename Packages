@@ -62,32 +62,16 @@ Author: Caio
 Name: CinemarkBRX
 
 Package: com.caiodpassis.fmipfix
-Version: 3.3.2
-Architecture: iphoneos-arm
-Maintainer: Caiodpassis
-Installed-Size: 40
-Depends: mobilesubstrate
-Filename: debs/com.caiodpassis.fmipfix_3.3.2_iphoneos-arm.deb
-Size: 7184
-MD5sum: a1a561b258d41f79d2da997149ffc3c2
-SHA1: 8e31c364b3f366c774ebcb2f6187cd56dca4fc56
-SHA256: 16c62f0a60b0824904e465b66fae2b8e745a76c2482c0dc24fe9a52130e41b5c
-Section: Tweaks
-Description: Diagnostico e correcao do envio de localizacao do Buscar Meu iPhone (aosnotifyd) no iOS 6
-Author: Caiodpassis
-Name: FMIPFix
-
-Package: com.caiodpassis.fmipfix
-Version: 3.6.0
+Version: 3.7.1
 Architecture: iphoneos-arm
 Maintainer: Caiodpassis
 Installed-Size: 80
 Depends: mobilesubstrate
-Filename: debs/com.caiodpassis.fmipfix_3.6.0_iphoneos-arm.deb
-Size: 24162
-MD5sum: b6401d4f0c379c0fb8c35d8381d3531e
-SHA1: 2e845419903eda7e88bdcea33908a5db1cd3a046
-SHA256: 214f665193e3359b287c6a124087b858eb260a5136eea4b7ea9a56d0937e3b1e
+Filename: debs/com.caiodpassis.fmipfix_3.7.1_iphoneos-arm.deb
+Size: 24692
+MD5sum: 107036cc729c22c6168041514b10180c
+SHA1: c23aea95138e20d677e27597004e3459161166e1
+SHA256: b9e48124d11755f257998527958c101eb8df035f3c019e7f123263a566e4f201
 Section: Tweaks
 Description: Diagnostico e correcao do envio de localizacao do Buscar Meu iPhone (aosnotifyd) no iOS 6
 Author: Caiodpassis
