@@ -109,6 +109,38 @@ Description: Diagnostico e correcao do envio de localizacao do Buscar Meu iPhone
 Author: Caiodpassis
 Name: FMIPFix
 
+Package: com.caiodpassis.fmipfix
+Version: 3.6.0
+Architecture: iphoneos-arm
+Maintainer: Caiodpassis
+Installed-Size: 80
+Depends: mobilesubstrate
+Filename: debs/com.caiodpassis.fmipfix_3.6.0_iphoneos-arm.deb
+Size: 24162
+MD5sum: b6401d4f0c379c0fb8c35d8381d3531e
+SHA1: 2e845419903eda7e88bdcea33908a5db1cd3a046
+SHA256: 214f665193e3359b287c6a124087b858eb260a5136eea4b7ea9a56d0937e3b1e
+Section: Tweaks
+Description: Diagnostico e correcao do envio de localizacao do Buscar Meu iPhone (aosnotifyd) no iOS 6
+Author: Caiodpassis
+Name: FMIPFix
+
+Package: com.caiodpassis.fmipfix
+Version: 3.6.0-1+debug
+Architecture: iphoneos-arm
+Maintainer: Caiodpassis
+Installed-Size: 88
+Depends: mobilesubstrate
+Filename: debs/com.caiodpassis.fmipfix_3.6.0-1+debug_iphoneos-arm.deb
+Size: 26604
+MD5sum: 2da4442162c3a69458eb8ec8fdd5fb16
+SHA1: df2a4dde2592143005698ab4b8b6e0e2a1c04da7
+SHA256: de84995522bc090007cc9763dbc31de0ce2660d52f6f312c6bd79232ae6a83cf
+Section: Tweaks
+Description: Diagnostico e correcao do envio de localizacao do Buscar Meu iPhone (aosnotifyd) no iOS 6
+Author: Caiodpassis
+Name: FMIPFix
+
 Package: com.caiodpassis.mydisneyfix
 Version: 2.1.0
 Architecture: iphoneos-arm
